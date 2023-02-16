@@ -6,7 +6,7 @@
     </head>
 <stlye>
 body {
-background-color:red;
+background-color: red;
 };************____************
 </style>
    <body>
